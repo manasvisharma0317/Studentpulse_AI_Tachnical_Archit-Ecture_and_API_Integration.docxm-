@@ -1,0 +1,2 @@
+# Studentpulse_AI_Tachnical_Archit-Ecture_and_API_Integration.docxm-
+StudentPulse_AI_Tachnical_Arcture_and_API_Integration project 
